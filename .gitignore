@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+*.xls*
+FILES_FOLDER/
+# Checksum manifest belongs to the original package, including excluded files.
+MANIFEST.sha256
